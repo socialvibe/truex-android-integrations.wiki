@@ -57,7 +57,7 @@ Here is [an example][sheppard] of a minimal android application that uses the Tr
 
 ### Google Ad Manager (GAM) DAI SDK Integration Example
 
-Here is a [reference application][gam] that outlines how to use the Google Ad Manager (GAM) DAI SDK with the TruexAdRenderer.
+Here is a [reference application][https://github.com/socialvibe/truex-android-google-ad-manager-reference-app] that outlines how to use the Google Ad Manager (GAM) DAI SDK with the TruexAdRenderer.
 
 ### Integration Documentation
 
