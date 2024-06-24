@@ -1,10 +1,1 @@
-## True[x] TV Integrations
-
-### Android TV & Fire TV Integrations
-
-Please refer to the [Android TV & Fire TV Getting Started][firetv] guide.
-
-> **Current Version**: `compile 'com.truex:TruexAdRenderer-tv:2.1.0'`
-
-
-[firetv]: https://github.com/socialvibe/truex-androidtv-integrations/wiki/Getting-Started
+Please refer to the [Android Getting Started](https://github.com/socialvibe/truex-android-integrations/blob/master/README.md) guide. Or, jump directly into the [reference app code sample](https://github.com/socialvibe/truex-android-mobile-reference-app).
